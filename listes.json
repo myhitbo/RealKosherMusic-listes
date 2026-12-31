@@ -1,9 +1,11 @@
 {
-  "app": { "build": 29979024 },
+  "app": {"build": 29979024},
   "masquees": [
     {"id":"6abe36cb2bbd5348e6a4d754","yt":"UCAYzuqh_iVmZbbRF-hSWuvw"},
     {"id":"6abe77d0ee98df1138f7d352","yt":"UCvzDS-uc-W7-9dTWix-JyOQ"},
-    {"id":"6ac3e3f93c24c39b5d3c349a","yt":"UCrZuaesF9yGwSoudLydI5Dg"}
+    {"id":"6ac3e3f93c24c39b5d3c349a","yt":"UCrZuaesF9yGwSoudLydI5Dg"},
+    {"id":"6abe348d44611f50cd6e923e","yt":"UCcds3S_2CEXAmkJnt89YYww"},
+    {"id":"6abe36d61a2f005a1d2bd617","yt":"UCFmc1S3LEovsxhK73yi6_gg"}
   ],
   "playlists": [
     {"youtube_id":"PLswASHiHOsDwEEdLcfyiLV2Nc-FpgxUHI","title":"שירים דתיים חדשים 2026 | מתעדכן כל יום","auteur":"המוזיקה היהודית העולמית"},
